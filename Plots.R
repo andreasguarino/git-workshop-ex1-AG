@@ -121,7 +121,7 @@ ggplot(na_nonzero, aes(x = Variable, y = n_missing, fill = Demographic_Rate)) +
     values = c(
       "Growth"      = "forestgreen",
       "Mortality"   = "steelblue",
-      "Recruitment" = "orange"
+      "Recruitment" = "red"
     )
   ) +
   labs(
