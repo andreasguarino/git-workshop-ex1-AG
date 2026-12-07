@@ -25,7 +25,7 @@ files <- c(
 #### PLOT # of NAs ####
 
 cov_vars <- c(
-  "Management", "LandUse", "Fragmentation", "LoggingIntensity",
+  "LandUse", "Fragmentation", "LoggingIntensity",
   "ThinningType", "Nitrogen_add", "Phosphorous_add", "Temp_manip",
   "Delta_temp", "Drought", "Fire", "CO2", "Ozone", "Elevation",
   "MATchel", "Temp_Seasonality", "MAPchel", "Precip_Seasonality",
