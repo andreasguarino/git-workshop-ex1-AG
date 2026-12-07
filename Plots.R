@@ -95,7 +95,7 @@ zero_na_vars <- na_all %>%
 subtitle_text <- str_wrap(
   paste0(
     "Excludes ", length(zero_na_vars),
-    " covariates with 0 NAs across all rates: ",
+    " moderators with 0 NAs across all rates: ",
     paste(zero_na_vars, collapse = ", ")
   ),
   width = 80
